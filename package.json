@@ -1,0 +1,55 @@
+{
+  "name": "mcp-vault-memory",
+  "version": "0.1.0",
+  "description": "MCP server that gives Claude Code persistent memory and hybrid (semantic + BM25) search over a markdown vault. Local-only by default: Ollama for embeddings and distillation.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-vault-memory": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "init": "tsx scripts/init.ts",
+    "register": "tsx scripts/register-accounts.ts",
+    "install-commands": "tsx scripts/install-commands.ts",
+    "install-hooks": "tsx scripts/install-hooks.ts",
+    "uninstall-hooks": "tsx scripts/install-hooks.ts --uninstall",
+    "import": "tsx scripts/import-sessions.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "memory",
+    "rag",
+    "ollama",
+    "obsidian",
+    "vault",
+    "embeddings",
+    "bm25",
+    "semantic-search"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "better-sqlite3": "^12.9.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.6.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
