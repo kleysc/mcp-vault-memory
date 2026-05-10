@@ -36,7 +36,7 @@ Search and outputs are **multilingual** by design — the embedding model and th
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/mcp-vault-memory
+git clone https://github.com/kleysc/mcp-vault-memory
 cd mcp-vault-memory
 npm install
 ```
